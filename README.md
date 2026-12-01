@@ -9,8 +9,10 @@ Public informational website for SoftwareGA Studio, hosted on GitHub Pages at ht
 - `legal/index.html` — product-policy publication status, **not** a privacy policy or terms.
 - `404.html` — custom not-found page.
 - `assets/` — shared CSS and original illustrative SVGs; no external frontend dependencies.
+- `assets/brand/` — Foundry B1 editable SVG masters and transparent PNG exports.
+- `docs/brand/README.md` — approved design direction, identity usage and export guide; integration/release status and QA limitations are documented there.
 
-The site uses no JavaScript, remote fonts, analytics scripts, advertising scripts or forms. Artwork is illustrative, not a screenshot or final product render. The visual identity is provisional. No public release date, store listing or unconfirmed business contact is asserted.
+The site uses no JavaScript, remote fonts, analytics scripts, advertising scripts or forms. Artwork is illustrative, not a screenshot or final product render. The Foundry B1 design and palette are owner-approved and authorized for integration through PR #8. The owner reported a preliminary name search; full trademark/figurative review and live browser validation remain separate checks. See the brand guide and QA record. No public release date, store listing or unconfirmed business contact is asserted.
 
 ## Publish and preview
 
@@ -22,7 +24,7 @@ For local preview, run `python -m http.server 8000` from the repository root, th
 - Replace illustrative artwork with approved images and screenshots.
 - Confirm dedicated public support and business contact details.
 - Publish product-specific privacy policy and terms after verifying the actual SDKs, processing, legal identity and applicable requirements. Do not submit the status page to Play Console as a privacy policy.
-- Confirm store URLs, product status and the final visual identity.
+- Confirm store URLs, product status, trademark screening and final identity deployment.
 - Verify navigation, keyboard accessibility, responsive layouts and deployed pages in real browsers.
 - Keep the site informational; no checkout or direct payment processing.
 
