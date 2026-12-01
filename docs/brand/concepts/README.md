@@ -122,3 +122,7 @@ Tras aprobación: refinar maestro, comprobar similitud y licencias según alcanc
 - PASS: cálculo de los pares de contraste de paleta indicados.
 - NOT RUN: render comparativo en navegador/dispositivo, inspección de favicon raster, prueba de navegación/zoom y auditoría integral de accesibilidad (se realizarán con la dirección aprobada).
 - PENDIENTE: búsqueda registral/figurativa, selección/aprobación del responsable, maestros definitivos, exportaciones, integración, PR final y validación del despliegue. Ninguna decisión de producto, ningún cambio en el repositorio del juego.
+
+## 9. Direction selected — B / Foundry
+
+The owner selected B / Foundry and requested refinement. The original comparison above is retained as historical evidence, not final approval. See [Foundry refinement, alternatives, application study and raster verification](foundry-refinement/README.md) for the current review. Final geometry and production integration remain pending approval.
