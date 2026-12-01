@@ -1,7 +1,7 @@
 # SoftwareGA Studio — Foundry B1 identity guide
 
-**Version:** 1.0, integration candidate · 01 December 2026  
-**Authority:** Owner approved Foundry B1 / Sculpted and its palette, and authorized preparation of masters, identity guide and web integration. [Issue #1](https://github.com/softwarega/softwarega.github.io/issues/1) · [PR #8](https://github.com/softwarega/softwarega.github.io/pull/8). Design selection is approved; publication, registry/figurative review and PR acceptance remain separate gates.
+**Version:** 1.0 · 01 December 2026  
+**Authority:** Owner approved Foundry B1 / Sculpted and its palette, and authorized preparation of masters, identity guide and web integration. [Issue #1](https://github.com/softwarega/softwarega.github.io/issues/1) · [PR #8](https://github.com/softwarega/softwarega.github.io/pull/8). Design selection is approved. The owner subsequently reported a name search and authorized continuation of the website rollout. This is not trademark clearance; registry/figurative review and deployed-site verification remain separate.
 
 ## 1. Identity
 
@@ -63,7 +63,7 @@ Font source: [Inter Project](https://github.com/rsms/inter), copyright 2016–20
 
 The four existing HTML pages reference a shared horizontal SVG in both header and footer. CSS roles are in assets/site.css; the browser theme color and favicon match Foundry. The studio hero was adapted to the approved visual direction without changing the layout or content. Existing URLs, game copy, conceptual-art disclaimers, policy-status disclaimer and game/asset art remain intact. No JavaScript, remote fonts, frameworks, analytics or new hosting dependencies.
 
-When changing any master, update its related variants and favicon; compare SVG geometry, export sizes and alpha, verify contrast on actual UI, run desktop/mobile checks and record a new revision. See [integration QA and pending checks](qa/FOUNDry-B1-validation.md). Do not merge this candidate before review, resolve or explicitly accept limitations as appropriate, and verify deployment from main after authorized merge.
+When changing any master, update its related variants and favicon; compare SVG geometry, export sizes and alpha, verify contrast on actual UI, run desktop/mobile checks and record a new revision. See [integration QA and pending checks](qa/FOUNDry-B1-validation.md). Review the exact candidate before an authorized merge and verify deployment from main afterwards. Preserve explicit limits and pending checks in the issue; website rollout does not establish legal clearance or full browser QA.
 
 ## 7. Trademark screening and limits
 
@@ -73,3 +73,7 @@ Visual identity approval is not trademark clearance. The 01 December 2026 open-w
 - [WIPO — check availability](https://www.wipo.int/en/web/madrid-system/check-availability) and [Global Brand Database image search instructions](https://www.wipo.int/en/web/global-brand-database/faqs_branddb).
 
 Before commercial adoption, search the official registries by name, variants (SoftwareGA, Software GA, SoftwareGA Studio), phonetic similarity and image (symbol and lockup; color and one-color). Scope by Portugal/EU and intended markets and relevant actual goods/services, assess active earlier rights and related classes; record query, date, scope, result IDs and review. Exact name alone does not rule out similarity. The interactive registry search and image upload have not been completed in this environment. No registration application, domain purchase, fees or declaration of availability. Keep the legal assessment separate from the website implementation and obtain competent review if necessary.
+
+## 8. Owner-reported screening and rollout decision — 01 December 2026
+
+The owner reported searching the studio name and finding some partial matches in the word Software, but not the complete name, and reported that those matches had expired. The owner authorized continuation of the website work. The exact registry, search terms, classes, territories, result IDs, status dates and figurative search evidence were not provided or independently checked; this is a report by the owner, not a verified search result. Do not infer availability, a right to register the mark, or absence of other earlier rights. Retain the full denominative/phonetic/figurative review before commercial expansion or trademark filing as appropriate. For the informational site, proceed with the approved identity and reversible PR rollout; record actual GitHub Pages and browser verification separately. No registration, expense, or product identity change is authorized by this decision.

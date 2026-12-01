@@ -12,7 +12,7 @@ Public informational website for SoftwareGA Studio, hosted on GitHub Pages at ht
 - `assets/brand/` — Foundry B1 editable SVG masters and transparent PNG exports.
 - `docs/brand/README.md` — approved design direction, identity usage and export guide; integration/release status and QA limitations are documented there.
 
-The site uses no JavaScript, remote fonts, analytics scripts, advertising scripts or forms. Artwork is illustrative, not a screenshot or final product render. The Foundry B1 design and palette are owner-approved; integration is prepared for review in PR #8, with trademark screening and deployment verification pending. No public release date, store listing or unconfirmed business contact is asserted.
+The site uses no JavaScript, remote fonts, analytics scripts, advertising scripts or forms. Artwork is illustrative, not a screenshot or final product render. The Foundry B1 design and palette are owner-approved and authorized for integration through PR #8. The owner reported a preliminary name search; full trademark/figurative review and live browser validation remain separate checks. See the brand guide and QA record. No public release date, store listing or unconfirmed business contact is asserted.
 
 ## Publish and preview
 
