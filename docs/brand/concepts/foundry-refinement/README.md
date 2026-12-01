@@ -1,6 +1,6 @@
 # Foundry — refinement after direction selection
 
-**Issue:** #1 · **PR:** #8 · **Status:** visual direction selected; final geometry and implementation pending approval.
+**Issue:** #1 · **PR:** #8 · **Historical refinement evidence.** B1 and palette subsequently approved by the owner; see [current guide](../../README.md) and [integration validation](../../qa/FOUNDry-B1-validation.md). Original decision-stage text below is preserved as history.
 
 ## Decision and scope
 

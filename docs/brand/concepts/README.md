@@ -126,3 +126,7 @@ Tras aprobación: refinar maestro, comprobar similitud y licencias según alcanc
 ## 9. Direction selected — B / Foundry
 
 The owner selected B / Foundry and requested refinement. The original comparison above is retained as historical evidence, not final approval. See [Foundry refinement, alternatives, application study and raster verification](foundry-refinement/README.md) for the current review. Final geometry and production integration remain pending approval.
+
+## 10. Gate A design selection accepted
+
+The owner explicitly approved **B1 / Sculpted** and the Foundry palette and authorized master assets, guide and web integration. See the [current brand guide](../README.md) and [integration evidence](../qa/FOUNDry-B1-validation.md). This exploration is historical; production merge and trademark review remain separate pending checks.
